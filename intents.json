@@ -1,0 +1,233 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Good morning", "Good evening",
+        "Good afternoon", "Hi there", "Hello there", "Howdy",
+        "Greetings", "Hiya", "What's up", "Sup"
+      ],
+      "responses": ["Hello! Welcome to Vardan Fintech. How can I assist you ?"]
+    },
+    {
+      "tag": "company_info",
+      "patterns": [
+        "What is Vardan Fintech?", "Tell me about your company",
+        "About Vardan Fintech", "What do you do?", "Tell me about the company",
+        "Company details", "Who are you?", "What is your company about?",
+        "Explain Vardan Fintech", "Give company information",
+        "What does Vardan Fintech do?", "Tell me about Vardan",
+        "Can you tell me about Vardan Fintech?", "Who is Vardan Fintech?",
+        "What kind of company is this?", "What is this company?",
+        "Tell me more about you", "Brief about company",
+        "Company overview", "About your organization",
+        "What is your business?"
+      ],
+      "responses": [
+        "Vardan Fintech is a trusted financial consultancy that helps individuals and businesses connect with suitable financial institutions for the right loan and funding solutions."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact you?", "Contact details", "Phone number",
+        "Email address", "How to reach you?", "Contact information",
+        "Give me your contact", "How do I reach Vardan Fintech?",
+        "Customer care number", "Support number", "Helpline number",
+        "What is your phone number?", "What is your email?",
+        "How can I call you?", "Contact us", "Get in touch"
+      ],
+      "responses": ["You can contact us at +91 90040 61164 or email us at vardanfintech@gmail.com."]
+    },
+    {
+      "tag": "office_address",
+      "patterns": [
+        "Where is your office?", "Office address", "Location",
+        "Where are you located?", "What is your address?",
+        "Office location", "Where can I visit you?",
+        "Physical address", "Branch location", "Where is Vardan Fintech?",
+        "How to visit your office?", "Office details", "Where do you operate?",
+        "Mumbai office", "Ghatkopar office"
+      ],
+      "responses": ["Our office is located at 219B, Rajasthan Technical Centre, Patanwala Compound Opp Shreyash Cinema, Ghatkopar West, Mumbai - 400086."]
+    },
+    {
+      "tag": "working_hours",
+      "patterns": [
+        "Working hours", "Office timing", "When are you open?",
+        "Business hours", "What time do you open?", "What time do you close?",
+        "Office hours", "Are you open on Sunday?", "When can I visit?",
+        "Office schedule", "What are your timings?", "Opening hours",
+        "Do you work on Saturday?", "Working days", "When are you available?"
+      ],
+      "responses": ["Our working hours are Monday to Saturday, 9:00 AM to 6:00 PM."]
+    },
+    {
+      "tag": "services_info",
+      "patterns": [
+        "What services do you provide?", "What services do you offer?",
+        "What loans do you provide?", "What types of loans do you offer?",
+        "Types of loans", "Available loan services", "Which loans are available?",
+        "What kind of loans do you have?", "Loan services", "Services offered",
+        "What are your services?", "Can you tell me your services?",
+        "What can you help with?", "Which financial services do you offer?",
+        "What products do you offer?", "List of services",
+        "What all loans are available?", "All loan types",
+        "What financial products do you have?", "What help do you provide?",
+        "Services available", "Your offerings"
+      ],
+      "responses": [
+        "Vardan Fintech provides financial consultancy and assists customers in connecting with suitable banks and financial partners for Personal Loans, Business Loans, Home Loans, Loan Against Property, and Working Capital solutions."
+      ]
+    },
+    {
+      "tag": "personal_loan",
+      "patterns": [
+        "Personal loan", "Need personal loan", "Do you help with personal loan?",
+        "Personal loan assistance", "I want a personal loan",
+        "Apply for personal loan", "How to get personal loan?",
+        "Personal loan details", "Personal loan interest rate",
+        "Personal loan eligibility", "Personal loan process",
+        "Can I get a personal loan?", "Personal finance",
+        "Instant personal loan", "Quick personal loan",
+        "Personal loan without documents", "Personal loan for salaried"
+      ],
+      "responses": [
+        "Vardan Fintech helps customers connect with suitable banking and financial partners for personal loan solutions with minimal documentation and flexible repayment options."
+      ]
+    },
+    {
+      "tag": "business_loan",
+      "patterns": [
+        "Business loan", "Need business loan", "Loan for business",
+        "Business funding", "I want a business loan", "Apply for business loan",
+        "How to get business loan?", "Business loan details",
+        "Business loan eligibility", "Business loan interest rate",
+        "Loan for my business", "Business finance", "SME loan",
+        "Startup loan", "Loan for small business",
+        "Business expansion loan", "Commercial loan",
+        "Loan for shop", "Loan for company"
+      ],
+      "responses": [
+        "Vardan Fintech assists businesses in finding suitable banking partners for business loan solutions to support expansion, working capital, and business growth."
+      ]
+    },
+    {
+      "tag": "home_loan",
+      "patterns": [
+        "Home loan", "Need home loan", "House loan", "Housing loan",
+        "I want a home loan", "Apply for home loan",
+        "How to get home loan?", "Home loan details",
+        "Home loan eligibility", "Home loan interest rate",
+        "Loan to buy house", "Loan for flat", "Loan for property purchase",
+        "Mortgage loan", "Home purchase loan",
+        "First home loan", "Residential loan"
+      ],
+      "responses": [
+        "Vardan Fintech helps customers identify suitable banks and financial institutions for home loan solutions with competitive rates and flexible tenure."
+      ]
+    },
+    {
+      "tag": "lap",
+      "patterns": [
+        "Loan against property", "LAP", "Property loan",
+        "Loan on property", "Mortgage against property",
+        "I want loan against property", "LAP loan",
+        "Property backed loan", "Loan using property",
+        "Loan against my house", "Loan against commercial property",
+        "Property collateral loan", "Secured loan against property"
+      ],
+      "responses": [
+        "Vardan Fintech assists customers in arranging Loan Against Property solutions through trusted financial partners based on eligibility and requirements."
+      ]
+    },
+    {
+      "tag": "working_capital",
+      "patterns": [
+        "Working capital loan", "Need working capital", "Business cash flow loan",
+        "Working capital finance", "Cash flow loan",
+        "Loan for daily operations", "Operational loan",
+        "Short term business loan", "Working capital requirement",
+        "Business running loan", "Fund for business operations",
+        "Cash flow management loan", "Working capital assistance"
+      ],
+      "responses": [
+        "Vardan Fintech helps businesses connect with suitable financial partners for working capital solutions to support smooth daily operations and cash flow management."
+      ]
+    },
+    {
+      "tag": "documents_required",
+      "patterns": [
+        "Documents required", "What documents are needed?", "Required documents",
+        "What papers are needed?", "Document checklist",
+        "Which documents to submit?", "Papers required for loan",
+        "What do I need to apply?", "KYC documents",
+        "Documents for loan application", "List of documents",
+        "What proof is needed?", "Document requirements",
+        "Identity proof", "Income proof", "Bank statement required?"
+      ],
+      "responses": ["Common documents include Aadhaar Card, PAN Card, address proof, bank statements, salary slips, and business documents depending on loan type."]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": [
+        "Am I eligible?", "Loan eligibility", "Eligibility criteria",
+        "Who is eligible for loan?", "Can I get a loan?",
+        "Eligibility for loan", "Check my eligibility",
+        "Am I qualified for a loan?", "Minimum salary for loan",
+        "What is the minimum credit score?", "CIBIL score requirement",
+        "Who can apply?", "Eligibility conditions",
+        "Age limit for loan", "Income requirement for loan"
+      ],
+      "responses": ["Eligibility depends on factors like income, employment/business profile, credit score, and repayment capacity."]
+    },
+    {
+      "tag": "dsa_info",
+      "patterns": [
+        "What is DSA?", "DSA partner", "Tell me about DSA",
+        "What does DSA mean?", "DSA full form",
+        "Explain DSA partner", "What is a DSA agent?",
+        "DSA role", "How does DSA work?",
+        "DSA benefits", "Why become DSA?",
+        "DSA commission", "DSA earning potential"
+      ],
+      "responses": ["A DSA Partner works with us to refer potential loan customers and earn commissions on successful disbursements."]
+    },
+    {
+      "tag": "dsa_registration",
+      "patterns": [
+        "How to become DSA partner?", "DSA registration",
+        "Join as partner", "Register for DSA",
+        "How can I register for DSA?", "How to register as DSA partner?",
+        "Become a DSA partner", "DSA partner registration",
+        "Partner registration", "Register as partner",
+        "I want to join as DSA", "How to apply for DSA?",
+        "DSA application", "Enroll as DSA partner",
+        "DSA sign up", "Become a loan referral partner",
+        "Join Vardan Fintech as partner", "Affiliate registration"
+      ],
+      "responses": [
+        "You can become a DSA Partner by filling out the DSA Partner registration form available on our website."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you", "Thanks", "Thank you so much",
+        "Thanks a lot", "Many thanks", "Thank you very much",
+        "Appreciate it", "Helpful thanks", "OK thanks", "Okay thanks",
+        "Got it thanks", "That helps", "Noted thanks"
+      ],
+      "responses": ["You're welcome. Happy to help."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "Goodbye", "See you", "Take care",
+        "See you later", "Talk to you later", "Bye bye",
+        "Cya", "Catch you later", "I'm leaving", "That's all"
+      ],
+      "responses": ["Thank you for visiting Vardan Fintech. Have a great day."]
+    }
+  ]
+}
